@@ -4,6 +4,7 @@
        <ol>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/An%C3%A1lise-de-Contexto">Análise de Contexto</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Personas">Personas</a></li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">Bibliografia</a></li>
        </ol>
   </li>
   <li> 
