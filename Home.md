@@ -18,11 +18,16 @@ Este documento está dividido em:
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Premissas-e-Restri%C3%A7%C3%B5es">Premissas e Restrições</a></li>
        </ol>
   </li>
+  <li>
+       Funcionalidades
+       <ol>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Casos-de-Uso">Casos de Uso</a></li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Casos-de-Uso">Processos de Negócio</a></li>
+       </ol>
+  </li>
   <li> 
        Definição Arquitetural
        <ol>
-         <li>Casos de Uso</li>
-         <li>Processos de Negócio</li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Decis%C3%B5es">Decisões</a></li>
          <li>Diagrama de Contexto</li>
          <li>Diagrama de Containers</li>
