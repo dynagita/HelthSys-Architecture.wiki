@@ -127,4 +127,72 @@ Para auxiliar na análise do problema e auxiliar na solução, foi criada uma Ma
 
 Com a Matriz CSD desenvolvida, para entender melhor as pessoas, objetos, ambientes, mensagens e serviços envolvidos, foi uma matriz POEMS para uma melhor compreensão das rotinas dos prontos socorros:
 
-
+<table>
+  <thead>
+    <th>P - Pessoas</th>
+    <th>O - Objetos</th>
+    <th>E - Ambiente (Enviorment)</th>
+    <th>M - Mensagens</th>
+    <th>S - Serviços</th>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Paciente</td>
+      <td>Smartphone</td>
+      <td>Pronto socorro</td>
+      <td></td>
+      <td>Atendimento ambulatorial me pronto socorro</td>
+    </tr>
+    <tr>
+      <td>Recepcionista</td>
+      <td>Computador</td>
+      <td>Recepção</td>
+      <td>Solicitação de dados pessoais</td>
+      <td>Cadastramento paciente</td>
+    </tr>
+    <tr>
+      <td rowspan=6>Enfermeiro</td>
+      <td>Papel</td>
+      <td rowspan=6>Sala Triagem</td>
+      <td rowspan=6>Captura de sintomas e dados básicos para classificação</td>
+      <td rowspan=6>Classificação do nível de urgência</td>
+    </tr>
+    <tr>
+      <td>Caneta</td>
+    </tr>
+    <tr>
+      <td>Termômetro</td>
+    </tr>
+    <tr>
+      <td>Estetoscópio</td>
+    </tr>
+    <tr>
+      <td>Medidor de Pressão</td>
+    </tr>
+    <tr>
+      <td>Oximetro</td>
+    </tr>
+    <tr>
+      <td rowspan=6>Médico</td>
+      <td>Palito</td>
+      <td rowspan=6>Consultório</td>
+      <td rowspan=6>Diagnóstico</td>
+      <td rowspan=6>Atendimento Médico</td>
+    </tr>
+    <tr>
+      <td>Estetoscópio</td>
+    </tr>
+    <tr>
+      <td>Otoscópio</td>
+    </tr>
+    <tr>
+      <td>Algodão</td>
+    </tr>
+    <tr>
+      <td>Papel</td>
+    </tr>
+    <tr>
+      <td>Caneta</td>
+    </tr>
+  </tbody>
+</table>
