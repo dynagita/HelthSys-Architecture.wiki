@@ -3,7 +3,7 @@
        Design Thinking
        <ol>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/An%C3%A1lise-de-Contexto">Análise de Contexto</a></li>
-         <li>Personas</li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Personas">Personas</a></li>
        </ol>
   </li>
   <li> 
