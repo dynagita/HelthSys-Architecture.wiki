@@ -1,5 +1,3 @@
-# Design Thinking
-
 ## Análise de Contexto
 
 Atualmente no Brasil, em geral, os prontos socorros trabalham com a classificação de riscos para atendimento em suas unidades. Após realizarem o cadastramento na unidade, o paciente entra em uma fila para consulta de triagem com um enfermeiro, então o enfermeiro faz a classificação do paciente em cinco ou em três níveis, dependendo do sistema aplicado em cada pronto socorro. Estes níveis são (ANS, 2012):
