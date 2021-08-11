@@ -1,0 +1,20 @@
+<ol>
+  <li> 
+       Design Thinking
+       <ol>
+         <li>Análise de Contexto</li>
+         <li>Personas</li>
+       </ol>
+  </li>
+  <li> 
+       Definição Arquitetural
+       <ol>
+         <li>Casos de Uso</li>
+         <li>Processos de Negócio</li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Decis%C3%B5es">Decisões</a></li>
+         <li>Diagrama de Contexto</li>
+         <li>Diagrama de Containers</li>
+         <li>Diagrama de Componentes</li>
+       </ol>
+  </li>
+</ol>
