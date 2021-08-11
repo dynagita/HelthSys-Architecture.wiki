@@ -7,6 +7,7 @@ O software descrito aqui, tem a missão de auxiliar o sistema de saúde brasilei
 Este documento está dividido em:
 
 <ol>
+  <li><a href="https://github.com/dynagita/architecture-helthsys/wiki">Home</a></li>
   <li> 
        Design Thinking
        <ol>
