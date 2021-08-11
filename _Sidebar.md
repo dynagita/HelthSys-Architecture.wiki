@@ -6,6 +6,7 @@
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Personas">Personas</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Benef%C3%ADcios-e-Justificativas">Benefícios e Justificativas</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Hip%C3%B3teses">Hipóteses</li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Objetivo-SMART">Objetivo SMART</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">Bibliografia</a></li>
        </ol>
   </li>
