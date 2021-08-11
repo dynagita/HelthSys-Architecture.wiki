@@ -20,7 +20,6 @@
   <li> 
        Definição Arquitetural
        <ol>
-         <li>Processos de Negócio</li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Decis%C3%B5es">Decisões</a></li>
          <li>Diagrama de Contexto</li>
          <li>Diagrama de Containers</li>
