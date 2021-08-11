@@ -14,7 +14,7 @@
        Funcionalidades
        <ol>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Casos-de-Uso">Casos de Uso</a></li>
-         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Casos-de-Uso">Processos de Negócio</a></li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Processos-de-Neg%C3%B3cio">Processos de Negócio</a></li>
        </ol>
   </li>
   <li> 
