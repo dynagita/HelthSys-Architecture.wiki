@@ -8,7 +8,6 @@
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Hip%C3%B3teses">Hipóteses</li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Objetivo-SMART">Objetivo SMART</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Premissas-e-Restri%C3%A7%C3%B5es">Premissas e Restrições</a></li>
-         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">Bibliografia</a></li>
        </ol>
   </li>
   <li> 
@@ -22,4 +21,5 @@
          <li>Diagrama de Componentes</li>
        </ol>
   </li>
+  <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">Bibliografia</a></li>
 </ol>
