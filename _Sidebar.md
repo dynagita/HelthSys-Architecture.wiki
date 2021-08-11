@@ -10,6 +10,15 @@
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Premissas-e-Restri%C3%A7%C3%B5es">Premissas e Restrições</a></li>
        </ol>
   </li>
+  <li>
+     <li>
+       Funcionalidades
+       <ol>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Casos-de-Uso">Casos de Uso</a></li>
+         <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Casos-de-Uso">Processos de Negócio</a></li>
+       </ol>
+     </li>
+  </li>
   <li> 
        Definição Arquitetural
        <ol>
