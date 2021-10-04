@@ -1,5 +1,8 @@
 ## Diagrama de Componentes
 
-### Cadastro Services
+### Cadastro Service
 
-![Diagrama de Containers](https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/HelthSysCadastroServiceComponents.png?raw=true)
+![Diagrama de Componente](https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/HelthSysCadastroServiceComponents.png?raw=true)
+
+### Triagem Service
+![Diagrama de Componentes](https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/HelthSysTriagemComponent.png?raw=true)
