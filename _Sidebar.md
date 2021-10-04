@@ -24,7 +24,7 @@
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Decis%C3%B5es">Decisões</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/blob/main/Diagramas/Arquitetura/Images/ContextoHelthSys.png">Diagrama de Contexto</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Diagrama-de-Containers">Diagrama de Containers</a></li>
-         <li>Diagrama de Componentes</li>
+         <li><a href="https://github.com/dynagita/HelthSys-Architecture/wiki/Diagrama-de-Componentes">Diagrama de Componentes</a></li>
        </ol>
   </li>
   <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">Bibliografia</a></li>
