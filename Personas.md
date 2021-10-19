@@ -1,16 +1,31 @@
 Uma vez realizada a análise de contexto, ficou evidente os atores que poderão ser beneficiados com a solução a ser proposta. Porém, para uma melhor solução, precisamos entender melhor os sentimentos de cada um destes atores. Como em nosso cenário não será possível à pesquisa de campo para conversar com cada uma destas pessoas, foi realizada a criação das personas abaixo para facilitar a criação do mapa de empatia, para possibilitar uma maior compreensão das dores de cada um dos perfis, conforme figuras: 2, 3, 4, 5.
 
+<div align="center">
+
 ![Figura 2](https://github.com/dynagita/architecture-helthsys/blob/main/Wiki/Images/MariaAparecidaFaxineira.png)
 <br/> Figura 2
+</div>
+
+<div align="center">
 
 ![Figura 3](https://github.com/dynagita/architecture-helthsys/blob/main/Wiki/Images/AbelCarlosSantosJuniorRecepcionista.png)
 <br/> Figura 3
+</div>
+
+<div align="center">
+
 
 ![Figura 4](https://github.com/dynagita/architecture-helthsys/blob/main/Wiki/Images/AlineBarbosaSantosEnfermeira.png)
 <br/> Figura 4
+</div>
+
+<div align="center">
+
 
 ![Figura 5](https://github.com/dynagita/architecture-helthsys/blob/main/Wiki/Images/ClariceDosSantosSilvaMedica.png)
 <br/> Figura 5
+</div>
+
 
 <table>
   <thead>
