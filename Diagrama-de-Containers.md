@@ -2,5 +2,5 @@
 <div align="center">
 
 
-![Diagrama de Containers](https://github.com/dynagita/architecture-helthsys/blob/main/Diagramas/Arquitetura/Images/ContainerHelthSys.png?raw=true)
+![Diagrama de Containers](https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/ContainerHelthSys.drawio.png)
 </div>
