@@ -29,3 +29,8 @@
 <div align="center">
    <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/IntegracaoComponent.drawio.png"/>
 </div>
+
+### Autenticação Service
+<div align="center">
+   <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/AuthComponent.drawio.png"/>
+</div>
