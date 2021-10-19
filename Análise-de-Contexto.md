@@ -24,8 +24,11 @@ Para estas consultas é necessário um enfermeiro à disposição. Nesta consult
 
 Em um estudo no hospital Santa Isabel, de janeiro a outubro de 2013, 63,59% dos atendimentos foram realizados em pacientes classificados com níveis três e quatro, conforme figura 1, sendo que 53,62% dos pacientes atendidos tiveram alta e puderam retornar para suas casas. <a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">(Alves, 2014)</a>.
 
+<div align="center">
 <img src="https://github.com/dynagita/architecture-helthsys/blob/main/Wiki/Images/RiskTable.png?raw=true"/><br/>
 Figura 1 - Classificação de Risco em Atendimento de Pronto Socorro (Alves, 2014)
+</div>
+
 
 Com estes dados, é possível verificar que as filas de espera dos hospitais estão concentradas entre os níveis urgente e pouco urgente. Avaliando que a grande maioria destes pacientes após o diagnóstico continuou o tratamento em casa, assim, podemos perceber que o diagnóstico precoce dos pacientes nestes níveis diminuiria drasticamente as longas filas nos prontos socorros.
 Para auxiliar na análise do problema e auxiliar na solução, foi criada uma Matriz CSD.
