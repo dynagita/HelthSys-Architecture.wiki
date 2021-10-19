@@ -40,6 +40,8 @@ Para facilitar a implantação dos sistemas, será utilizado práticas de DEVOPS
 •	Estratégia de Entrega – Container Docker
 •	Esteiras de Publicação – Azure DEVOPS e Azure APPCenter
 
+## Autenticação e Autorização
 
+Para autenticação e autorização será utilizado a tecnologia JWT, em um micro serviço desacoplado denominado AuthService os novos cadastros serão realizados, assim, será utilizado o KrakenD para gerenciar os tokens realizar as validações.
 
 
