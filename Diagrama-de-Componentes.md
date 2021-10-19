@@ -20,6 +20,10 @@
    <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/DiagnosticoComponent.png?raw=true"/>
 </div>
 
+### Prontuário Service
+<div align="center">
+   <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/ProntuarioComponent.drawio.png"/>
+</div>
 
 
 
