@@ -37,6 +37,7 @@
 ![Brainstorm](https://github.com/dynagita/architecture-helthsys/blob/main/Wiki/Images/Brainstorm.png?raw=true)
 <br/>Figura 6
 </div>
+
 ### Priorização de Ideias
 
 <table>
