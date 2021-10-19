@@ -25,6 +25,7 @@
    <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/ProntuarioComponent.drawio.png"/>
 </div>
 
-
-
-
+### Integração Service
+<div align="center">
+   <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/IntegracaoComponent.drawio.png"/>
+</div>
