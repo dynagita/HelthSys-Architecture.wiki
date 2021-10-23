@@ -2,7 +2,7 @@
 
 ### Cadastro Service
 <div align="center">
-   <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/CadastroServiceComponents.png?raw=true" />
+   <img src="https://github.com/dynagita/HelthSys-Architecture/blob/main/Diagramas/Arquitetura/Images/CadastroComponent.png?raw=true" />
 </div>
 
 ### Triagem Service
