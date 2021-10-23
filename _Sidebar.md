@@ -25,6 +25,7 @@
          <li><a href="https://github.com/dynagita/HelthSys-Architecture/wiki/Diagrama-de-Contexto">Diagrama de Contexto</a></li>
          <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Diagrama-de-Containers">Diagrama de Containers</a></li>
          <li><a href="https://github.com/dynagita/HelthSys-Architecture/wiki/Diagrama-de-Componentes">Diagrama de Componentes</a></li>
+         <li><a href="https://github.com/dynagita/HelthSys-Architecture/wiki/Diagrama-de-Classes">Diagrama de Classes</a></li>
        </ol>
   </li>
   <li><a href="https://github.com/dynagita/architecture-helthsys/wiki/Bibliografia">Bibliografia</a></li>
